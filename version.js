@@ -1,0 +1,1 @@
+gameVersion="38e51702";dataVersion="bf9d0097";showVersion="0.2.1430.20150304.1141A";lang="577a6f4b";
